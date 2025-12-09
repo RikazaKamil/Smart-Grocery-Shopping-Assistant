@@ -1,0 +1,53 @@
+{
+    "history": {
+        "milk": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-16"
+        },
+        "bread": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-14"
+        },
+        "honey": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-16"
+        },
+        "butter": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-09"
+        },
+        "cheese": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-16"
+        },
+        "oil": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-16"
+        },
+        "biscuit": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-16"
+        },
+        "paratta": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-16"
+        },
+        "soda": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-16"
+        },
+        "sparkling water": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-16"
+        },
+        "choco": {
+            "purchase_date": "2025-12-09",
+            "expiry_date": "2025-12-16"
+        },
+        "banana": {
+            "purchase_date": "2025-12-05",
+            "expiry_date": "2025-12-12"
+        }
+    },
+    "list": []
+}
